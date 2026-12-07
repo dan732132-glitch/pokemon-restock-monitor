@@ -1,0 +1,61 @@
+{
+  "telegram_bot_token": "PASTE_YOUR_BOT_TOKEN_HERE",
+  "telegram_chat_id": "PASTE_YOUR_CHAT_ID_HERE",
+
+  "check_every_seconds": 180,
+
+  "must_include_any": ["pokemon"],
+  "product_types": ["elite trainer box", "etb", "booster bundle", "booster box", "booster display"],
+  "exclude_if_contains": ["lego", "sleeve", "binder", "deck box", "storage", "plush", "figure", "case for", "toploader", "empty"],
+
+  "sites": {
+    "John Lewis": {
+      "enabled": true,
+      "parser": "johnlewis",
+      "search_urls": [
+        "https://www.johnlewis.com/search?search-term=pokemon%20elite%20trainer%20box",
+        "https://www.johnlewis.com/search?search-term=pokemon%20booster%20bundle",
+        "https://www.johnlewis.com/search?search-term=pokemon%20booster%20box"
+      ]
+    },
+    "Waterstones": {
+      "enabled": true,
+      "parser": "waterstones",
+      "search_urls": [
+        "https://www.waterstones.com/books/search/term/pokemon+elite+trainer+box",
+        "https://www.waterstones.com/books/search/term/pokemon+booster+bundle",
+        "https://www.waterstones.com/books/search/term/pokemon+booster+box"
+      ]
+    },
+    "Pokemon Center UK": {
+      "enabled": true,
+      "parser": "generic",
+      "search_urls": ["https://www.pokemoncenter.com/en-gb/search/elite-trainer-box"]
+    },
+    "Smyths Toys": {
+      "enabled": true,
+      "parser": "generic",
+      "search_urls": ["https://www.smythstoys.com/uk/en-gb/search/?text=pokemon+elite+trainer+box"]
+    },
+    "The Entertainer": {
+      "enabled": true,
+      "parser": "generic",
+      "search_urls": ["https://www.thetoyshop.com/search?text=pokemon+elite+trainer+box"]
+    },
+    "Argos": {
+      "enabled": true,
+      "parser": "generic",
+      "search_urls": ["https://www.argos.co.uk/search/pokemon-elite-trainer-box/"]
+    },
+    "Sports Direct": {
+      "enabled": true,
+      "parser": "generic",
+      "search_urls": ["https://www.sportsdirect.com/searchresults?descriptionfilter=pokemon+elite+trainer+box"]
+    },
+    "WHSmith": {
+      "enabled": true,
+      "parser": "generic",
+      "search_urls": ["https://www.whsmith.co.uk/search?q=pokemon+elite+trainer+box"]
+    }
+  }
+}
